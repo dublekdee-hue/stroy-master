@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>СтройМастер</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="header-menu">
+      <div class="logo">СтройМастер</div>
+      <button class="burger" aria-label="Открыть меню">☰</button>
+      <nav class="nav-menu">
+        <a href="#">Главная</a>
+        <a href="#">Услуги</a>
+        <a href="#">Портфолио</a>
+        <a href="#">Контакты</a>
+      </nav>
+      <div class="actions">
+        <a href="#" class="phone">+7 (495) 123-45-67</a>
+        <button class="btn">Бесплатный замер</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <h1>Ремонт квартир под ключ в Москве</h1>
+      <p>От Дизайн-проекта до сдачи — 45 дней. Гарантия 3 года</p>
+      <div class="hero-buttons">
+        <button class="btn-hero1">Расчитать стоимость</button>
+        <button class="btn-hero2">Посмотреть работы</button>
+      </div>
+    </section>
+
+    <section class="features">
+      <h2>Почему выбирают нас</h2>
+      <div class="container">
+        <div class="card">
+          <h3>Без предоплаты</h3>
+          <p>Оплата по факту выполненных работ</p>
+        </div>
+        <div class="card">
+          <h3>Фиксированная цена</h3>
+          <p>Цена в договоре не меняется</p>
+        </div>
+        <div class="card">
+          <h3>Гарантия 3 года</h3>
+          <p>Письменная гарантия на все виды выполненных работ</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="services">
+      <h2>Наши услуги</h2>
+      <div class="servise-container">
+        <div class="service-card">
+          <h3>Косметический ремонт</h3>
+          <p class="service-price">от 3 500 ₽/м²</p>
+        </div>
+        <div class="service-card">
+          <h3>Капитальный ремонт</h3>
+          <p class="service-price">от 7 000 ₽/м²</p>
+        </div>
+        <div class="service-card">
+          <h3>Евроремонт</h3>
+          <p class="service-price">от 12 000 ₽/м²</p>
+        </div>
+        <div class="service-card">
+          <h3>Дизайн-проект</h3>
+          <p class="service-price">от 25 000 ₽</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="callback">
+      <h2>Получите бесплатный расчет</h2>
+      <p class="callback-text">
+        Оставь номер, мы перезвоним в течение 15 минут
+      </p>
+      <form class="callback-form">
+        <input type="text" placeholder="Ваше имя" />
+        <input type="tel" placeholder="Телефон" />
+        <button type="submit">Отправить</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 СтройМастер. Все права защищены</p>
+    </footer>
+
+    <div class="modal-overlay">
+      <div class="modal">
+        <button class="modal-close" aria-label="Закрыть">x</button>
+        <h2>Заказать бесплатный замер</h2>
+        <form class="modal-form">
+          <input type="text" placeholder="Ваше имя" />
+          <input type="tel" placeholder="Ваш телефон" />
+          <button type="submit">Отправить</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
